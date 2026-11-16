@@ -1,5 +1,7 @@
 # ats-app
 
+https://github.com/user-attachments/assets/d021bf17-759b-434d-942a-b84bb18ba8ea
+
 **New here? Read the [User Manual](user_manual.md):** a plain-language guide for HR testers and business evaluators.
 Specs live in `_docs/` (start with `ats-project-scope.md` and `tech-stack.md`).
 You might also want to check `tradeoffs.md` to understand how this PoC differ from a enterprise ready solution.
